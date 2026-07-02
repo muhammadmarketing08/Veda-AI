@@ -1,105 +1,183 @@
-# 🤖 Veda AI
+<div align="center">
 
-Veda AI is a modular personal AI assistant written in Python.
+# Veda AI
 
-The project is built around a plugin-based architecture, allowing new features to be added without modifying the core system.
+### AI That Understands You
+
+Modern Modular Personal AI Assistant
 
 ---
 
-# Current Features
+Veda AI is a modular desktop AI assistant written in Python.
 
-* Plugin System
-* Memory System
-* Knowledge Memory
-* User Profile
-* Internet Search
-* Calculator
-* Date & Time
-* File Reader
-* Modern GUI
-* Memory Confirmation
-* Service Container Architecture
+Designed with scalability, clean architecture and modern UI in mind.
+
+Currently under active development.
+
+Version
+
+**0.3 Alpha - Nova**
+
+</div>
+
+---
+
+# Features
+
+- Modular Skill System
+- Plugin System
+- Personal Memory
+- Knowledge Memory
+- Internet Search
+- Calculator
+- Date & Time
+- Profile Memory
+- Modern UI (In Progress)
+- Git Version Control
+- Clean Architecture
+
+---
+
+# Screenshots
+
+Coming Soon
 
 ---
 
 # Project Structure
 
 ```
-veda_V2/
+app/
 
-│
+core/
 
-├── app/
-│   ├── core/
-│   ├── knowledge/
-│   ├── memory/
-│   ├── plugins/
-│   ├── services/
-│   ├── skills/
-│   └── ui/
-│
-├── plugins/
-│
-├── data/
-│
-├── main.py
-├── README.md
-└── CHANGELOG.md
+knowledge/
+
+memory/
+
+plugins/
+
+services/
+
+skills/
+
+ui/
+
+docs/
+
+data/
+
+plugins/
+
+main.py
 ```
 
 ---
 
-# Architecture
+# Documentation
 
-Veda follows a modular architecture.
+docs/
 
-```
-GUI
- │
- ▼
-Brain
- │
- ▼
-Skill Manager
- │
- ▼
-Plugins
- │
- ▼
-Services
- │
- ▼
-Memory / Knowledge / Internet
-```
+Brand Guide
 
----
+UI Guide
 
-# Goals
+Architecture
 
-* Personal AI Assistant
-* Expandable Plugin System
-* Smart Memory
-* Knowledge Engine
-* Voice Assistant
-* AI Agent
-* Vision Support
+Roadmap
+
+Change Log
 
 ---
 
 # Current Version
 
-Veda AI v0.2.9 Refactor
+Veda AI 0.3 Alpha
+
+Codename
+
+Nova
 
 ---
 
-# Upcoming
+# Roadmap
 
-## Veda AI v0.3 Alpha
+## 0.3 Alpha
 
-* Knowledge Engine V2
-* Smart Memory
-* Memory Editing
-* Conversation Memory
-* Semantic Search
-* File Intelligence
-* Internet Search V2
+Modern UI
+
+Sidebar
+
+Chat Bubbles
+
+Themes
+
+Components
+
+Splash Screen
+
+---
+
+## 0.4 Beta
+
+Voice
+
+Image Support
+
+Markdown
+
+Code Blocks
+
+Settings
+
+---
+
+## 0.5 RC
+
+Optimization
+
+Performance
+
+Testing
+
+Bug Fixes
+
+---
+
+## 1.0 Stable
+
+Complete AI Assistant
+
+---
+
+# Technologies
+
+Python
+
+CustomTkinter
+
+Git
+
+GitHub
+
+Plugin Architecture
+
+---
+
+# Author
+
+Muhammad Yasin
+
+---
+
+# License
+
+MIT License
+
+---
+
+<div align="center">
+
+Made with ❤️ by Muhammad Yasin
+
+</div>

@@ -1,0 +1,11 @@
+class Spacing:
+
+    WINDOW_PADDING = 20
+
+    PANEL_PADDING = 15
+
+    CHAT_PADDING = 12
+
+    BUBBLE_RADIUS = 18
+
+    INPUT_HEIGHT = 46
