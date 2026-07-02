@@ -1,0 +1,8 @@
+{
+    "name": "Internet",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Internet Search",
+    "entry": "plugin.py",
+    "enabled": true
+}

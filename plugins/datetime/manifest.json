@@ -1,0 +1,8 @@
+{
+    "name": "DateTime",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Date and Time plugin",
+    "entry": "plugin.py",
+    "enabled": true
+}

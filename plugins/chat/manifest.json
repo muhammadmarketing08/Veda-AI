@@ -1,0 +1,8 @@
+{
+    "name": "Chat",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Chat AI",
+    "entry": "plugin.py",
+    "enabled": true
+}

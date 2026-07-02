@@ -1,0 +1,8 @@
+{
+    "name": "Profile",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "User Profile",
+    "entry": "plugin.py",
+    "enabled": true
+}

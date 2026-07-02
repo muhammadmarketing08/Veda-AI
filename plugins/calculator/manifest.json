@@ -1,0 +1,8 @@
+{
+    "name": "Calculator",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Calculator plugin",
+    "entry": "plugin.py",
+    "enabled": true
+}

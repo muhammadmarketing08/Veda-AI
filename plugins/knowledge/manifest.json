@@ -1,0 +1,8 @@
+{
+    "name": "Knowledge",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Knowledge Memory Plugin",
+    "entry": "plugin.py",
+    "enabled": true
+}

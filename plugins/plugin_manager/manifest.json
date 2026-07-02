@@ -1,0 +1,8 @@
+{
+    "name": "Plugin",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Plugin Manager",
+    "entry": "plugin.py",
+    "enabled": true
+}

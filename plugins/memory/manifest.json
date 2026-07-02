@@ -1,0 +1,8 @@
+{
+    "name": "Memory",
+    "version": "1.0",
+    "author": "Muhammad",
+    "description": "Memory plugin",
+    "entry": "plugin.py",
+    "enabled": true
+}
