@@ -1,9 +1,9 @@
 import customtkinter as ctk
 
 from app.ui.themes.colors import Colors
-from app.ui.themes.brand import Brand
 
 from app.ui.v03.components.sidebar.sidebar import Sidebar
+from app.ui.v03.components.chat.chat_view import ChatView
 
 
 class MainWindow(ctk.CTk):
@@ -12,62 +12,42 @@ class MainWindow(ctk.CTk):
 
         super().__init__()
 
-        self.title(
-            f"{Brand.NAME} {Brand.VERSION}"
-        )
+        self.title("Veda AI 0.3 Alpha")
 
-        self.geometry("1400x900")
-
-        self.minsize(
-            1100,
-            700
-        )
+        self.geometry("1400x850")
 
         self.configure(
             fg_color=Colors.WINDOW
         )
 
-        self.create_layout()
+        self.grid_columnconfigure(0, weight=0)
+        self.grid_columnconfigure(1, weight=1)
 
-    def create_layout(self):
+        self.grid_rowconfigure(0, weight=1)
 
-        self.grid_rowconfigure(
-            0,
-            weight=1
-        )
+        self.build()
 
-        self.grid_columnconfigure(
-            0,
-            weight=1
-        )
+    def build(self):
 
-        container = ctk.CTkFrame(
-            self,
-            fg_color=Colors.WINDOW
-        )
+        self.sidebar = Sidebar(self)
 
-        container.grid(
+        self.sidebar.grid(
             row=0,
             column=0,
+            sticky="ns"
+        )
+
+        self.chat = ChatView(self)
+
+        self.chat.grid(
+            row=0,
+            column=1,
             sticky="nsew"
         )
 
-        container.grid_columnconfigure(
-            1,
-            weight=1
-        )
 
-        container.grid_rowconfigure(
-            0,
-            weight=1
-        )
+if __name__ == "__main__":
 
-        sidebar = Sidebar(container)
+    app = MainWindow()
 
-        sidebar.grid(
-            row=0,
-            column=0,
-            sticky="nsw"
-        )
-
-        self.container = container
+    app.mainloop()

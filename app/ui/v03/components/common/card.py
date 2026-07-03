@@ -25,14 +25,14 @@ class Card(ctk.CTkFrame):
             border_color = Colors.BORDER
 
         super().__init__(
-            master=master,
+            master,
             width=width,
             height=height,
-            corner_radius=corner_radius,
             fg_color=fg_color,
+            corner_radius=corner_radius,
             border_width=border_width,
             border_color=border_color,
             **kwargs
         )
 
-        self.grid_propagate(False)
+        self.pack_propagate(False)

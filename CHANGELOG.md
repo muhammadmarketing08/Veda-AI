@@ -68,3 +68,19 @@ Planned Features:
 * Better User Profile
 * File Intelligence
 * Internet Search V2
+
+# Veda AI 0.3 Alpha
+
+## Sprint 1
+
+### Added
+
+- New Sidebar
+- UI Kit
+- Card Widget
+- Badge Widget
+- Avatar Widget
+- Label Widget
+- Sidebar Header
+- Sidebar Menu
+- Sidebar Stats
